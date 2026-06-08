@@ -1,0 +1,1058 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="OneSanchara — Bengaluru's trusted trek & travel organiser. 10+ years, 1000+ treks, 500L+ happy travellers. Book sunrise treks, backpacking trips, weekend getaways and international tours.">
+  <title>OneSanchara — Trek. Explore. Live.</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Favicon SVG inline -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23156843'/><path d='M16 6 L26 22 H6 Z' fill='white'/><rect x='14' y='22' width='4' height='4' fill='white'/></svg>">
+</head>
+<body>
+
+<!-- Scroll Progress -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- ═══════════════════════════════════════════
+     NAVIGATION
+════════════════════════════════════════════ -->
+<nav class="navbar" id="navbar">
+  <div class="container nav-inner">
+
+    <a href="index.html" class="nav-logo">
+      <div class="nav-logo-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l4-8 4 4 3-6 4 10"/><path d="M3 21h18"/></svg>
+      </div>
+      <span class="nav-logo-text">One<span>Sanchara</span></span>
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="index.html" class="nav-link active">Home</a></li>
+      <li><a href="destinations.html" class="nav-link">Destinations</a></li>
+      <li><a href="categories.html" class="nav-link">Categories</a></li>
+      <li><a href="find-packages.html" class="nav-link">Find Trips</a></li>
+      <li><a href="about.html" class="nav-link">About</a></li>
+      <li><a href="blogs.html" class="nav-link">Blogs</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+
+    <div class="nav-right">
+      <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+  </div>
+</nav>
+
+<!-- Mobile Nav -->
+<nav class="mobile-nav" id="mobileNav">
+  <a href="index.html">Home</a>
+  <a href="destinations.html">Destinations</a>
+  <a href="categories.html">Categories</a>
+  <a href="find-packages.html">Find Trips</a>
+  <a href="about.html">About Us</a>
+  <a href="blogs.html">Blogs</a>
+  <a href="contact.html">Contact</a>
+  <div class="mobile-nav-footer">
+    <a href="find-packages.html" class="btn btn-amber btn-lg">Explore All Trips →</a>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════════════════════
+     HERO
+════════════════════════════════════════════ -->
+<section class="hero">
+  <div class="hero-bg">
+    <div class="hero-slides">
+      <div class="hero-slide active" style="background-image:url('https://images.unsplash.com/photo-1551632811-561732d1e306?w=1920&q=85&auto=format&fit=crop')"></div>
+      <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1920&q=85&auto=format&fit=crop')"></div>
+      <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?w=1920&q=85&auto=format&fit=crop')"></div>
+      <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1476611338391-6f395a0dd82e?w=1920&q=85&auto=format&fit=crop')"></div>
+    </div>
+    <div class="hero-overlay"></div>
+  </div>
+
+  <!-- Slide dots -->
+  <div class="hero-dots">
+    <button class="hero-dot active" data-index="0"></button>
+    <button class="hero-dot" data-index="1"></button>
+    <button class="hero-dot" data-index="2"></button>
+    <button class="hero-dot" data-index="3"></button>
+  </div>
+
+  <!-- Floating stat cards -->
+  <div class="hero-stats">
+    <div class="hero-stat-card">
+      <div class="hero-stat-num">10+</div>
+      <div class="hero-stat-label">Years of<br>Adventure</div>
+    </div>
+    <div class="hero-stat-card">
+      <div class="hero-stat-num">1K+</div>
+      <div class="hero-stat-label">Treks<br>Organised</div>
+    </div>
+    <div class="hero-stat-card">
+      <div class="hero-stat-num">77+</div>
+      <div class="hero-stat-label">Active<br>Events</div>
+    </div>
+  </div>
+
+  <div class="hero-content container">
+    <div class="hero-badge">
+      <span class="hero-badge-dot"></span>
+      77+ Active Events Available Now
+    </div>
+
+    <h1 class="hero-title">
+      Your Next<br>
+      <span class="highlight">Great Adventure</span><br>
+      Starts Here
+    </h1>
+
+    <p class="hero-sub">
+      From misty sunrise treks to sun-soaked beach trails — OneSanchara crafts journeys that turn strangers into friends and moments into memories.
+    </p>
+
+    <div class="hero-actions">
+      <a href="find-packages.html" class="btn btn-amber btn-lg">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        Explore All Trips
+      </a>
+      <a href="about.html" class="btn btn-ghost btn-lg">
+        Our Story →
+      </a>
+    </div>
+
+    <!-- Search Bar -->
+    <form class="hero-search" id="heroSearchForm">
+      <div class="hero-search-field">
+        <label for="searchDest">Destination</label>
+        <select id="searchDest">
+          <option value="">Any Destination</option>
+          <optgroup label="Karnataka">
+            <option>Coorg</option><option>Chikmagalur</option><option>Dandeli</option>
+            <option>Gokarna</option><option>Kodachadri</option><option>Hampi</option><option>Sakleshpur</option>
+          </optgroup>
+          <optgroup label="Kerala">
+            <option>Wayanad</option><option>Munnar</option><option>Alleppey</option><option>Varkala</option>
+          </optgroup>
+          <optgroup label="Tamil Nadu">
+            <option>Ooty</option><option>Kodaikanal</option><option>Kanyakumari</option><option>Yercaud</option>
+          </optgroup>
+          <optgroup label="International">
+            <option>Dubai</option><option>Bhutan</option>
+          </optgroup>
+        </select>
+      </div>
+      <div class="hero-search-divider"></div>
+      <div class="hero-search-field">
+        <label for="searchCat">Trip Type</label>
+        <select id="searchCat">
+          <option value="">All Categories</option>
+          <option>Sunrise Treks</option>
+          <option>Backpacking Trips</option>
+          <option>Two Day Treks</option>
+          <option>One Day Trips</option>
+          <option>Weekend Getaways</option>
+          <option>Women Trips</option>
+          <option>International</option>
+          <option>Water Sports</option>
+        </select>
+      </div>
+      <div class="hero-search-divider"></div>
+      <div class="hero-search-field">
+        <label for="searchBudget">Budget</label>
+        <select id="searchBudget">
+          <option value="">Any Budget</option>
+          <option>Under ₹500</option>
+          <option>₹500 – ₹2,000</option>
+          <option>₹2,000 – ₹6,000</option>
+          <option>Above ₹6,000</option>
+        </select>
+      </div>
+      <button type="submit" class="hero-search-btn">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        Search
+      </button>
+    </form>
+  </div>
+
+  <div class="scroll-hint">
+    <div class="scroll-hint-wheel"></div>
+    Scroll
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     STATS BAR
+════════════════════════════════════════════ -->
+<section class="stats-bar">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-item reveal">
+        <div class="stat-num"><span data-counter data-target="10" data-suffix="+">10+</span></div>
+        <div class="stat-label">Years of Experience</div>
+        <div class="stat-desc">Trusted since 2014</div>
+      </div>
+      <div class="stat-item reveal delay-1">
+        <div class="stat-num"><span data-counter data-target="500" data-suffix="L+">500L+</span></div>
+        <div class="stat-label">Happy Travellers</div>
+        <div class="stat-desc">And counting every day</div>
+      </div>
+      <div class="stat-item reveal delay-2">
+        <div class="stat-num"><span data-counter data-target="1000" data-suffix="+">1,000+</span></div>
+        <div class="stat-label">Treks Organised</div>
+        <div class="stat-desc">Across South India & beyond</div>
+      </div>
+      <div class="stat-item reveal delay-3">
+        <div class="stat-num"><span data-counter data-target="77" data-suffix="+">77+</span></div>
+        <div class="stat-label">Active Events</div>
+        <div class="stat-desc">Ongoing right now</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     TRIP CATEGORIES
+════════════════════════════════════════════ -->
+<section class="categories-section">
+  <div class="container">
+    <div class="section-header flex-between" style="align-items:flex-end;flex-wrap:wrap;gap:16px;">
+      <div>
+        <div class="eyebrow reveal">What We Offer</div>
+        <h2 class="reveal delay-1">Choose Your<br>Adventure Style</h2>
+      </div>
+      <a href="categories.html" class="btn btn-outline reveal delay-2">View All Categories</a>
+    </div>
+
+    <div class="categories-scroll-wrapper">
+      <div class="categories-track">
+
+        <div class="category-card reveal">
+          <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&q=80&auto=format&fit=crop" alt="Sunrise Treks" loading="lazy">
+          <div class="category-overlay"></div>
+          <div class="category-content">
+            <div class="category-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+            </div>
+            <div class="category-name">Sunrise Treks</div>
+            <div class="category-count">30 events · from ₹165</div>
+          </div>
+        </div>
+
+        <div class="category-card reveal delay-1">
+          <img src="https://images.unsplash.com/photo-1527856263669-12c3a0af2aa6?w=400&q=80&auto=format&fit=crop" alt="Backpacking" loading="lazy">
+          <div class="category-overlay"></div>
+          <div class="category-content">
+            <div class="category-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><rect x="9" y="2" width="6" height="10" rx="1"/><path d="M12 12v6"/></svg>
+            </div>
+            <div class="category-name">Backpacking Trips</div>
+            <div class="category-count">43 events · from ₹629</div>
+          </div>
+        </div>
+
+        <div class="category-card reveal delay-2">
+          <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=400&q=80&auto=format&fit=crop" alt="Two Day Treks" loading="lazy">
+          <div class="category-overlay"></div>
+          <div class="category-content">
+            <div class="category-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+            </div>
+            <div class="category-name">Two-Day Treks</div>
+            <div class="category-count">30 events · from ₹1,999</div>
+          </div>
+        </div>
+
+        <div class="category-card reveal delay-3">
+          <img src="https://images.unsplash.com/photo-1535498730771-e735b998cd64?w=400&q=80&auto=format&fit=crop" alt="Women Trips" loading="lazy">
+          <div class="category-overlay"></div>
+          <div class="category-content">
+            <div class="category-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div class="category-name">Women Trips</div>
+            <div class="category-count">Safe · Curated · Empowering</div>
+          </div>
+        </div>
+
+        <div class="category-card reveal delay-4">
+          <img src="https://images.unsplash.com/photo-1505118380757-91f5f5632de0?w=400&q=80&auto=format&fit=crop" alt="One Day Trips" loading="lazy">
+          <div class="category-overlay"></div>
+          <div class="category-content">
+            <div class="category-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div class="category-name">One Day Trips</div>
+            <div class="category-count">17 events · from ₹629</div>
+          </div>
+        </div>
+
+        <div class="category-card reveal delay-5">
+          <img src="https://images.unsplash.com/photo-1451772741724-d20990422508?w=400&q=80&auto=format&fit=crop" alt="Water Sports" loading="lazy">
+          <div class="category-overlay"></div>
+          <div class="category-content">
+            <div class="category-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h20M2 12c3-4 5-4 8 0s5 4 8 0M2 18c3-4 5-4 8 0s5 4 8 0M2 6c3-4 5-4 8 0s5 4 8 0"/></svg>
+            </div>
+            <div class="category-name">Water Sports</div>
+            <div class="category-count">Kayaking · Scuba · Rafting</div>
+          </div>
+        </div>
+
+        <div class="category-card reveal delay-6">
+          <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=400&q=80&auto=format&fit=crop" alt="International" loading="lazy">
+          <div class="category-overlay"></div>
+          <div class="category-content">
+            <div class="category-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>
+            </div>
+            <div class="category-name">International Trips</div>
+            <div class="category-count">Dubai · Bhutan · &amp; More</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     DESTINATIONS
+════════════════════════════════════════════ -->
+<section class="destinations-section">
+  <div class="container">
+    <div class="section-header center">
+      <div class="eyebrow reveal">Where We Go</div>
+      <h2 class="reveal delay-1">Discover Stunning<br>Destinations</h2>
+      <p class="reveal delay-2">From the misty hills of Chikmagalur to the pristine beaches of Gokarna — explore South India's finest and beyond.</p>
+    </div>
+
+    <div class="dest-tabs reveal delay-1">
+      <button class="dest-tab active" data-region="all">All Regions</button>
+      <button class="dest-tab" data-region="karnataka">Karnataka</button>
+      <button class="dest-tab" data-region="kerala">Kerala</button>
+      <button class="dest-tab" data-region="tamilnadu">Tamil Nadu</button>
+      <button class="dest-tab" data-region="international">International</button>
+    </div>
+
+    <div class="dest-grid">
+      <div class="dest-card reveal" data-region="karnataka">
+        <img src="https://images.unsplash.com/photo-1599707367072-cd6ada2bc375?w=600&q=80&auto=format&fit=crop" alt="Chikmagalur" loading="lazy">
+        <div class="dest-overlay"></div>
+        <span class="dest-count">12 packages</span>
+        <div class="dest-info"><div class="dest-name">Chikmagalur</div><div class="dest-state">Karnataka · Coffee Hills</div></div>
+      </div>
+      <div class="dest-card reveal delay-1" data-region="karnataka">
+        <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?w=600&q=80&auto=format&fit=crop" alt="Coorg" loading="lazy">
+        <div class="dest-overlay"></div>
+        <span class="dest-count">8 packages</span>
+        <div class="dest-info"><div class="dest-name">Coorg</div><div class="dest-state">Karnataka · Scotland of India</div></div>
+      </div>
+      <div class="dest-card reveal delay-2" data-region="karnataka">
+        <img src="https://images.unsplash.com/photo-1531761535209-180857e963b9?w=600&q=80&auto=format&fit=crop" alt="Gokarna" loading="lazy">
+        <div class="dest-overlay"></div>
+        <span class="dest-count">6 packages</span>
+        <div class="dest-info"><div class="dest-name">Gokarna</div><div class="dest-state">Karnataka · Beach Paradise</div></div>
+      </div>
+      <div class="dest-card reveal delay-3" data-region="karnataka">
+        <img src="https://images.unsplash.com/photo-1555993539-1732b0258235?w=600&q=80&auto=format&fit=crop" alt="Hampi" loading="lazy">
+        <div class="dest-overlay"></div>
+        <span class="dest-count">5 packages</span>
+        <div class="dest-info"><div class="dest-name">Hampi</div><div class="dest-state">Karnataka · UNESCO Heritage</div></div>
+      </div>
+      <div class="dest-card reveal delay-1" data-region="kerala">
+        <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?w=600&q=80&auto=format&fit=crop" alt="Wayanad" loading="lazy">
+        <div class="dest-overlay"></div>
+        <span class="dest-count">7 packages</span>
+        <div class="dest-info"><div class="dest-name">Wayanad</div><div class="dest-state">Kerala · Green Heaven</div></div>
+      </div>
+      <div class="dest-card reveal delay-2" data-region="kerala">
+        <img src="https://images.unsplash.com/photo-1580715847173-de5ee29a4a5c?w=600&q=80&auto=format&fit=crop" alt="Munnar" loading="lazy">
+        <div class="dest-overlay"></div>
+        <span class="dest-count">6 packages</span>
+        <div class="dest-info"><div class="dest-name">Munnar</div><div class="dest-state">Kerala · Tea Country</div></div>
+      </div>
+      <div class="dest-card reveal delay-3" data-region="tamilnadu">
+        <img src="https://images.unsplash.com/photo-1580977251946-6ad84427c4e9?w=600&q=80&auto=format&fit=crop" alt="Ooty" loading="lazy">
+        <div class="dest-overlay"></div>
+        <span class="dest-count">9 packages</span>
+        <div class="dest-info"><div class="dest-name">Ooty</div><div class="dest-state">Tamil Nadu · Queen of Hills</div></div>
+      </div>
+      <div class="dest-card reveal delay-4" data-region="tamilnadu">
+        <img src="https://images.unsplash.com/photo-1587474260584-136574528ed5?w=600&q=80&auto=format&fit=crop" alt="Kodaikanal" loading="lazy">
+        <div class="dest-overlay"></div>
+        <span class="dest-count">5 packages</span>
+        <div class="dest-info"><div class="dest-name">Kodaikanal</div><div class="dest-state">Tamil Nadu · Princess of Hills</div></div>
+      </div>
+      <div class="dest-card reveal delay-2" data-region="international">
+        <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600&q=80&auto=format&fit=crop" alt="Dubai" loading="lazy">
+        <div class="dest-overlay"></div>
+        <span class="dest-count">From ₹45,000</span>
+        <div class="dest-info"><div class="dest-name">Dubai</div><div class="dest-state">UAE · 6D/5N Package</div></div>
+      </div>
+      <div class="dest-card reveal delay-3" data-region="international">
+        <img src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=600&q=80&auto=format&fit=crop" alt="Bhutan" loading="lazy">
+        <div class="dest-overlay"></div>
+        <span class="dest-count">From ₹57,000</span>
+        <div class="dest-info"><div class="dest-name">Bhutan</div><div class="dest-state">Himalayan Kingdom · 8D/7N</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     FEATURED PACKAGES
+════════════════════════════════════════════ -->
+<section class="packages-section">
+  <div class="container">
+    <div class="view-all-row">
+      <div>
+        <div class="eyebrow reveal">Popular Packages</div>
+        <h2 class="reveal delay-1">Trending Adventures</h2>
+      </div>
+      <a href="find-packages.html" class="btn btn-outline reveal delay-2">View All 77+ Trips</a>
+    </div>
+
+    <div class="pkg-filter-row">
+      <div class="pkg-tabs">
+        <button class="pkg-tab active" data-cat="all">All</button>
+        <button class="pkg-tab" data-cat="sunrise">Sunrise Treks</button>
+        <button class="pkg-tab" data-cat="day">Day Trips</button>
+        <button class="pkg-tab" data-cat="weekend">Weekend Trips</button>
+        <button class="pkg-tab" data-cat="international">International</button>
+      </div>
+    </div>
+
+    <div class="packages-grid">
+
+      <!-- Card 1 -->
+      <div class="pkg-card reveal" data-cat="sunrise" data-drawer="true" data-title="Skandagiri Sunrise Trek" data-img="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80&auto=format&fit=crop" data-price="₹165" data-duration="1 Day" data-difficulty="Easy" data-location="Chikballapur, KA" data-badge="Best Seller" data-desc="One of the most popular sunrise treks near Bengaluru, Skandagiri stands at 1450 m. Trekking through ghostly white clouds at dawn is a magical experience. Night departure, certified guide, ~8 km trail." data-highlights="Night departure from Bengaluru|Summit campfire at 1450 m|Watch the sun rise above the clouds|Certified guide included|Solo travellers always welcome">
+        <div class="pkg-card-img">
+          <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80&auto=format&fit=crop" alt="Skandagiri Sunrise Trek" loading="lazy">
+          <span class="pkg-badge">Best Seller</span>
+          <button class="pkg-wishlist" aria-label="Wishlist">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </button>
+        </div>
+        <div class="pkg-body">
+          <div class="pkg-meta">
+            <span class="pkg-meta-item"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> 1 Day</span>
+            <span class="pkg-meta-item"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l4-8 4 4 3-6 4 10"/></svg> Easy</span>
+            <span class="pkg-meta-item"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg> 10–45 pax</span>
+          </div>
+          <h3 class="pkg-title"><a href="#">Skandagiri Sunrise Trek</a></h3>
+          <div class="pkg-location">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Chikballapur, Karnataka
+          </div>
+          <div class="pkg-footer">
+            <div class="pkg-price">
+              <span class="from">Starting from</span>
+              <span class="amount">₹165</span>
+              <span class="per"> / person</span>
+            </div>
+            <a href="#" class="pkg-book">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="pkg-card reveal delay-1" data-cat="sunrise" data-drawer="true" data-title="Nandi Hills Sunrise Trek" data-img="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=600&q=80&auto=format&fit=crop" data-price="₹165" data-duration="1 Day" data-difficulty="Easy" data-location="Bangalore Rural, KA" data-badge="Popular" data-desc="A short sunrise experience just 60 km from Bengaluru. Nandi Hills offers stunning views of the valley wrapped in morning mist. Perfect for first-time trekkers and families looking for a quick escape." data-highlights="Only 60 km from Bengaluru|Misty valley panoramic views|Ideal for beginners|Morning snacks included|Certified guide">
+        <div class="pkg-card-img">
+          <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=600&q=80&auto=format&fit=crop" alt="Nandi Hills" loading="lazy">
+          <span class="pkg-badge green">Popular</span>
+          <button class="pkg-wishlist" aria-label="Wishlist">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </button>
+        </div>
+        <div class="pkg-body">
+          <div class="pkg-meta">
+            <span class="pkg-meta-item"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> 1 Day</span>
+            <span class="pkg-meta-item"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l4-8 4 4 3-6 4 10"/></svg> Easy</span>
+          </div>
+          <h3 class="pkg-title"><a href="#">Nandi Hills Sunrise Trek</a></h3>
+          <div class="pkg-location">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Bangalore Rural, Karnataka
+          </div>
+          <div class="pkg-footer">
+            <div class="pkg-price">
+              <span class="from">Starting from</span>
+              <span class="amount">₹165</span>
+              <span class="per"> / person</span>
+            </div>
+            <a href="#" class="pkg-book">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="pkg-card reveal delay-2" data-cat="day" data-drawer="true" data-title="Kudremukh One Day Trek" data-img="https://images.unsplash.com/photo-1476611338391-6f395a0dd82e?w=600&q=80&auto=format&fit=crop" data-price="₹1,499" data-duration="1 Day" data-difficulty="Moderate" data-location="Chikmagalur, KA" data-badge="Must Do" data-desc="Kudremukh (horse face peak) rises to 1894 m in the Western Ghats. The trail winds through UNESCO biosphere shola forests, grasslands, and babbling streams — one of Karnataka's most scenic treks." data-highlights="Trek through UNESCO biosphere reserve|Streams and waterfalls en route|Stunning 360° panoramic views|Homestay lunch included|Expert naturalist guide">
+        <div class="pkg-card-img">
+          <img src="https://images.unsplash.com/photo-1476611338391-6f395a0dd82e?w=600&q=80&auto=format&fit=crop" alt="Kudremukh Trek" loading="lazy">
+          <span class="pkg-badge">Must Do</span>
+          <button class="pkg-wishlist" aria-label="Wishlist">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </button>
+        </div>
+        <div class="pkg-body">
+          <div class="pkg-meta">
+            <span class="pkg-meta-item"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> 1 Day</span>
+            <span class="pkg-meta-item"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l4-8 4 4 3-6 4 10"/></svg> Moderate</span>
+          </div>
+          <h3 class="pkg-title"><a href="#">Kudremukh One Day Trek</a></h3>
+          <div class="pkg-location">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Chikmagalur, Karnataka
+          </div>
+          <div class="pkg-footer">
+            <div class="pkg-price">
+              <span class="from">Starting from</span>
+              <span class="amount">₹1,499</span>
+              <span class="per"> / person</span>
+            </div>
+            <a href="#" class="pkg-book">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="pkg-card reveal delay-1" data-cat="weekend" data-drawer="true" data-title="Gokarna Beach Trek & Camping" data-img="https://images.unsplash.com/photo-1531761535209-180857e963b9?w=600&q=80&auto=format&fit=crop" data-price="₹2,099" data-duration="2 Days / 1 Night" data-difficulty="Easy" data-location="Gokarna, KA" data-badge="2 Days" data-desc="Gokarna's famous beach circuit links 5 pristine beaches — Om, Half Moon, Paradise, Kudle, and Gokarna Beach. Overnight camping under the stars, bonfire, and ocean views all night." data-highlights="Trek across 5 pristine beaches|Beach camping under stars|Bonfire and music nights|Swimming and sunset sessions|All meals included">
+        <div class="pkg-card-img">
+          <img src="https://images.unsplash.com/photo-1531761535209-180857e963b9?w=600&q=80&auto=format&fit=crop" alt="Gokarna Trek" loading="lazy">
+          <span class="pkg-badge green">2 Days</span>
+          <button class="pkg-wishlist" aria-label="Wishlist">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </button>
+        </div>
+        <div class="pkg-body">
+          <div class="pkg-meta">
+            <span class="pkg-meta-item"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> 2 Days</span>
+            <span class="pkg-meta-item"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l4-8 4 4 3-6 4 10"/></svg> Easy</span>
+            <span class="pkg-meta-item">🏕️ Camping</span>
+          </div>
+          <h3 class="pkg-title"><a href="#">Gokarna Beach Trek &amp; Camping</a></h3>
+          <div class="pkg-location">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Gokarna, Karnataka
+          </div>
+          <div class="pkg-footer">
+            <div class="pkg-price">
+              <span class="from">Starting from</span>
+              <span class="amount">₹2,099</span>
+              <span class="per"> / person</span>
+            </div>
+            <a href="#" class="pkg-book">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="pkg-card reveal delay-2" data-cat="weekend" data-drawer="true" data-title="Wayanad Trip (2D/1N)" data-img="https://images.unsplash.com/photo-1580715847173-de5ee29a4a5c?w=600&q=80&auto=format&fit=crop" data-price="₹4,499" data-duration="2 Days / 1 Night" data-difficulty="Easy" data-location="Wayanad, Kerala" data-badge="2 Days" data-desc="Wayanad is a lush paradise of misty mountains, wildlife reserves, and ancient cave paintings. This 2-day trip covers Edakkal Caves, Soochipara Waterfalls, Banasura Sagar Dam, and forest camp stay." data-highlights="Edakkal Caves prehistoric carvings|Soochipara Falls trek|Wildlife safari opportunity|Forest camp stay|All meals and transport">
+        <div class="pkg-card-img">
+          <img src="https://images.unsplash.com/photo-1580715847173-de5ee29a4a5c?w=600&q=80&auto=format&fit=crop" alt="Wayanad Trip" loading="lazy">
+          <span class="pkg-badge green">2 Days</span>
+          <button class="pkg-wishlist" aria-label="Wishlist">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </button>
+        </div>
+        <div class="pkg-body">
+          <div class="pkg-meta">
+            <span class="pkg-meta-item"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> 2 Days</span>
+            <span class="pkg-meta-item">🏡 Homestay</span>
+          </div>
+          <h3 class="pkg-title"><a href="#">Wayanad Trip (2D/1N)</a></h3>
+          <div class="pkg-location">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Wayanad, Kerala
+          </div>
+          <div class="pkg-footer">
+            <div class="pkg-price">
+              <span class="from">Starting from</span>
+              <span class="amount">₹4,499</span>
+              <span class="per"> / person</span>
+            </div>
+            <a href="#" class="pkg-book">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 6 - International -->
+      <div class="pkg-card reveal delay-3" data-cat="international" data-drawer="true" data-title="Dubai Tour Package (6D/5N)" data-img="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600&q=80&auto=format&fit=crop" data-price="₹45,000" data-duration="6 Days / 5 Nights" data-difficulty="Easy" data-location="Dubai, UAE" data-badge="International" data-desc="Experience the glitz of Dubai — Burj Khalifa, Dubai Mall, Desert Safari, Dubai Creek, Gold Souk, and a day trip to Abu Dhabi. Flights from Bengaluru and 5-star hotel stay included." data-highlights="Burj Khalifa (124th floor) visit|Desert Safari with BBQ dinner|Dubai Frame and Marina cruise|Flights + 5-star hotel included|Visa assistance provided">
+        <div class="pkg-card-img">
+          <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600&q=80&auto=format&fit=crop" alt="Dubai" loading="lazy">
+          <span class="pkg-badge blue">International</span>
+          <button class="pkg-wishlist" aria-label="Wishlist">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </button>
+        </div>
+        <div class="pkg-body">
+          <div class="pkg-meta">
+            <span class="pkg-meta-item"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> 6D/5N</span>
+            <span class="pkg-meta-item">✈️ International</span>
+          </div>
+          <h3 class="pkg-title"><a href="#">Dubai Tour Package (6D/5N)</a></h3>
+          <div class="pkg-location">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Dubai, UAE
+          </div>
+          <div class="pkg-footer">
+            <div class="pkg-price">
+              <span class="from">Starting from</span>
+              <span class="amount">₹45,000</span>
+              <span class="per"> / person</span>
+            </div>
+            <a href="#" class="pkg-book">Enquire</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     WHY CHOOSE US
+════════════════════════════════════════════ -->
+<section class="why-section">
+  <div class="container">
+    <div class="why-layout">
+
+      <!-- Visual -->
+      <div class="why-visual reveal-left">
+        <div class="why-img-main">
+          <img src="https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?w=800&q=85&auto=format&fit=crop" alt="Trek group" loading="lazy">
+        </div>
+        <div class="why-img-float">
+          <img src="https://images.unsplash.com/photo-1551632436-cbf8dd35adfa?w=400&q=80&auto=format&fit=crop" alt="Nature" loading="lazy">
+        </div>
+        <div class="why-badge-float">
+          <div class="num">500L+</div>
+          <div class="lbl">Happy<br>Travellers</div>
+        </div>
+      </div>
+
+      <!-- Content -->
+      <div class="reveal-right">
+        <div class="eyebrow" style="margin-bottom:14px;">Why OneSanchara</div>
+        <h2 style="margin-bottom:12px;">We Don't Just Organise<br>Trips — We Craft <span class="grad-text">Stories</span></h2>
+        <p style="margin-bottom:8px;">Since 2014, OneSanchara has been Bengaluru's most trusted travel companion — crafting adventures for over 500 lakh travellers across South India and beyond.</p>
+        <p>Every route is handpicked. Every guide is trained. Every journey is safe.</p>
+
+        <div class="why-features">
+          <div class="why-feature">
+            <div class="why-feature-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div class="why-feature-text">
+              <h4>Safety First, Always</h4>
+              <p>Trained first-aiders, safety gear, and emergency protocols on every single trek and trip.</p>
+            </div>
+          </div>
+          <div class="why-feature">
+            <div class="why-feature-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M6 20v-1a6 6 0 0 1 12 0v1"/></svg>
+            </div>
+            <div class="why-feature-text">
+              <h4>Expert Local Guides</h4>
+              <p>Our guides know every trail, every shortcut, and every hidden viewpoint by heart.</p>
+            </div>
+          </div>
+          <div class="why-feature">
+            <div class="why-feature-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l4-8 4 4 3-6 4 10"/><circle cx="12" cy="12" r="10"/></svg>
+            </div>
+            <div class="why-feature-text">
+              <h4>Handpicked Hidden Gems</h4>
+              <p>Beyond the tourist trail — we take you to places most travellers never discover.</p>
+            </div>
+          </div>
+          <div class="why-feature">
+            <div class="why-feature-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div class="why-feature-text">
+              <h4>Solo-Traveller Friendly</h4>
+              <p>Always welcome. Group departures from Bengaluru every weekend — meet your tribe on the trail.</p>
+            </div>
+          </div>
+          <div class="why-feature">
+            <div class="why-feature-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="15" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+            </div>
+            <div class="why-feature-text">
+              <h4>Corporate &amp; Group Packages</h4>
+              <p>Custom outings for teams of 10+. Team-building, offsite retreats, and adventure days.</p>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-top:32px;">
+          <a href="about.html" class="btn btn-primary btn-lg">Learn Our Story →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     TESTIMONIALS
+════════════════════════════════════════════ -->
+<section class="testimonials-section">
+  <div class="container">
+    <div class="section-header center">
+      <div class="eyebrow reveal">Traveller Stories</div>
+      <h2 class="reveal delay-1" style="color:#fff;">What Our Explorers Say</h2>
+      <p class="reveal delay-2" style="color:rgba(255,255,255,.6);">Real stories from real adventurers who trusted OneSanchara with their journeys.</p>
+    </div>
+
+    <div class="testi-track-wrap reveal">
+      <div class="testi-track">
+        <div class="testi-card">
+          <div class="testi-quote-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg></div>
+          <p class="testi-text">"Skandagiri with OneSanchara was absolutely magical. The guide was knowledgeable, the group was warm, and watching sunrise above the clouds was life-changing. Already booked my next trek!"</p>
+          <div class="testi-footer">
+            <img class="testi-avatar" src="https://images.unsplash.com/photo-1494790108755-2616b332c1a2?w=100&h=100&q=80&auto=format&fit=crop&crop=face" alt="Priya S.">
+            <div>
+              <div class="testi-name">Priya Sharma</div>
+              <div class="testi-trip">Skandagiri Sunrise Trek</div>
+            </div>
+            <div class="testi-stars" style="margin-left:auto;">
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card">
+          <div class="testi-quote-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg></div>
+          <p class="testi-text">"I was a solo female traveller and was nervous about joining a group. But OneSanchara made me feel so safe and included. The Wayanad trip was the best decision of my life. Will be back for Bhutan!"</p>
+          <div class="testi-footer">
+            <img class="testi-avatar" src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=100&h=100&q=80&auto=format&fit=crop&crop=face" alt="Meera K.">
+            <div>
+              <div class="testi-name">Meera Krishnan</div>
+              <div class="testi-trip">Wayanad 2D/1N Trip</div>
+            </div>
+            <div class="testi-stars" style="margin-left:auto;">
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card">
+          <div class="testi-quote-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg></div>
+          <p class="testi-text">"We did a corporate outing to Kodachadri with a team of 28 people. The logistics were flawless, the guides were amazing, and everyone came back energised. Best team-building experience we've ever had!"</p>
+          <div class="testi-footer">
+            <img class="testi-avatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&q=80&auto=format&fit=crop&crop=face" alt="Rahul P.">
+            <div>
+              <div class="testi-name">Rahul Patil</div>
+              <div class="testi-trip">Kodachadri Corporate Outing</div>
+            </div>
+            <div class="testi-stars" style="margin-left:auto;">
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card">
+          <div class="testi-quote-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg></div>
+          <p class="testi-text">"The Gokarna beach trek was absolutely stunning. Camped under the stars, trekked through beautiful beaches, and made friends I still talk to daily. OneSanchara knows how to create community."</p>
+          <div class="testi-footer">
+            <img class="testi-avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&h=100&q=80&auto=format&fit=crop&crop=face" alt="Arjun N.">
+            <div>
+              <div class="testi-name">Arjun Naik</div>
+              <div class="testi-trip">Gokarna Beach Trek</div>
+            </div>
+            <div class="testi-stars" style="margin-left:auto;">
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="testi-controls">
+      <button class="testi-btn" data-dir="prev" aria-label="Previous">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+      </button>
+      <div class="testi-dots">
+        <button class="testi-dot active"></button>
+        <button class="testi-dot"></button>
+        <button class="testi-dot"></button>
+        <button class="testi-dot"></button>
+      </div>
+      <button class="testi-btn" data-dir="next" aria-label="Next">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     BLOG SECTION
+════════════════════════════════════════════ -->
+<section class="blog-section">
+  <div class="container">
+    <div class="view-all-row">
+      <div>
+        <div class="eyebrow reveal">Travel Diaries</div>
+        <h2 class="reveal delay-1">Stories from the Trail</h2>
+      </div>
+      <a href="blogs.html" class="btn btn-outline reveal delay-2">Read All Stories</a>
+    </div>
+
+    <div class="blog-grid">
+      <div class="blog-card reveal">
+        <div class="blog-card-img">
+          <img src="https://images.unsplash.com/photo-1587474260584-136574528ed5?w=800&q=80&auto=format&fit=crop" alt="Kodaikanal Blog" loading="lazy">
+        </div>
+        <div class="blog-body">
+          <span class="blog-tag">Budget Travel</span>
+          <h3 class="blog-title"><a href="blogs.html">Kodaikanal Trip on a Budget: Tips for Affordable Travel</a></h3>
+          <p class="blog-excerpt">Planning a trip to Kodaikanal without breaking the bank? We've got you covered with insider tips on affordable stays, local food spots, and free attractions that most tourists miss.</p>
+          <div class="blog-meta">
+            <span class="blog-meta-item"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg> Jan 12, 2025</span>
+            <span class="blog-meta-item"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> 6 min read</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="blog-card reveal delay-1">
+        <div class="blog-card-img">
+          <img src="https://images.unsplash.com/photo-1535498730771-e735b998cd64?w=600&q=80&auto=format&fit=crop" alt="Women Treks" loading="lazy">
+        </div>
+        <div class="blog-body">
+          <span class="blog-tag">Women's Travel</span>
+          <h3 class="blog-title"><a href="blogs.html">Empowering Trails: A Complete Guide to Women's Treks in India</a></h3>
+          <p class="blog-excerpt">Safety, gear, community — everything a solo female trekker needs to know before hitting the trails in India.</p>
+          <div class="blog-meta">
+            <span class="blog-meta-item"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg> Feb 3, 2025</span>
+            <span class="blog-meta-item"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> 8 min read</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="blog-card reveal delay-2">
+        <div class="blog-card-img">
+          <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=600&q=80&auto=format&fit=crop" alt="Nandi Hills" loading="lazy">
+        </div>
+        <div class="blog-body">
+          <span class="blog-tag">Destinations</span>
+          <h3 class="blog-title"><a href="blogs.html">Nandi Hills: Bangalore's Serene Escape into Nature and History</a></h3>
+          <p class="blog-excerpt">Explore the magical sunrise, the ancient Tipu Sultan fortress, and the misty valleys that make Nandi Hills a must-visit from Bengaluru.</p>
+          <div class="blog-meta">
+            <span class="blog-meta-item"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg> Mar 21, 2025</span>
+            <span class="blog-meta-item"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> 5 min read</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     CTA / CONTACT SECTION
+════════════════════════════════════════════ -->
+<section class="cta-section">
+  <div class="container">
+    <div class="cta-card reveal-scale">
+      <div>
+        <div class="eyebrow" style="color:var(--amber-400);margin-bottom:14px;">
+          <span style="background:var(--amber-400);"></span>
+          Ready to Explore?
+        </div>
+        <h2 class="cta-title">Your Adventure is One<br>Call Away</h2>
+        <p class="cta-sub">All departures from Bengaluru. Solo travellers always welcome.<br>Minimum 10 pax · Maximum 45 pax · Custom tours available.</p>
+
+        
+        <div class="cta-actions">
+          <a href="find-packages.html" class="btn btn-amber btn-lg">Browse All Trips</a>
+          <a href="contact.html" class="btn btn-ghost btn-lg">Contact Us</a>
+        </div>
+      </div>
+
+      <div class="cta-visual">
+        <div class="cta-visual-img">
+          <img src="https://images.unsplash.com/photo-1551632436-cbf8dd35adfa?w=560&q=85&auto=format&fit=crop" alt="Trek" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════════ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <div class="footer-logo-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l4-8 4 4 3-6 4 10"/><path d="M3 21h18"/></svg>
+          </div>
+          <span class="footer-logo-text">One<span>Sanchara</span></span>
+        </div>
+        <p class="footer-desc">Bengaluru's most trusted trek &amp; travel organiser since 2014. We craft adventures that turn strangers into lifelong friends.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-btn" aria-label="Instagram">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="#" class="social-btn" aria-label="Facebook">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="#" class="social-btn" aria-label="YouTube">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.95C5.12 20 12 20 12 20s6.88 0 8.59-.47a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg>
+          </a>
+          <a href="#" class="social-btn" aria-label="WhatsApp">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html" class="footer-link">Home</a></li>
+          <li><a href="about.html" class="footer-link">About Us</a></li>
+          <li><a href="find-packages.html" class="footer-link">Find Packages</a></li>
+          <li><a href="categories.html" class="footer-link">Trip Categories</a></li>
+          <li><a href="destinations.html" class="footer-link">Destinations</a></li>
+          <li><a href="blogs.html" class="footer-link">Travel Blogs</a></li>
+          <li><a href="contact.html" class="footer-link">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Top Destinations</h4>
+        <ul class="footer-links">
+          <li><a href="#" class="footer-link">Coorg</a></li>
+          <li><a href="#" class="footer-link">Chikmagalur</a></li>
+          <li><a href="#" class="footer-link">Gokarna</a></li>
+          <li><a href="#" class="footer-link">Wayanad</a></li>
+          <li><a href="#" class="footer-link">Ooty</a></li>
+          <li><a href="#" class="footer-link">Kodaikanal</a></li>
+          <li><a href="#" class="footer-link">Hampi</a></li>
+          <li><a href="#" class="footer-link">Dubai</a></li>
+          <li><a href="#" class="footer-link">Bhutan</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Get in Touch</h4>
+        <div class="footer-contact-items">
+          <div class="footer-contact-item">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <div class="footer-contact-text">
+              <strong>Base City</strong>
+              Bengaluru, Karnataka, India
+            </div>
+          </div>
+          <div class="footer-contact-item">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            <div class="footer-contact-text">
+              <strong>WhatsApp</strong>
+              <a href="contact.html" style="color:inherit;">Send us a message</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2025 OneSanchara. All rights reserved. Made with ♥ in Bengaluru.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cancellation Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- WhatsApp Float -->
+<div class="wa-float">
+  <span class="wa-tooltip">Chat with us on WhatsApp</span>
+  <a href="contact.html" target="_blank" rel="noopener" class="wa-btn" aria-label="WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+</div>
+
+<!-- Script -->
+<script src="js/main.js"></script>
+
+<!-- Detail Drawer -->
+<div class="detail-drawer" id="detailDrawer">
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <div class="drawer-panel">
+    <div class="drawer-header-img">
+      <img id="drawerImg" src="" alt="">
+      <div class="drawer-img-overlay"></div>
+      <button class="drawer-close" id="drawerClose">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div class="drawer-img-bottom">
+        <span class="drawer-img-badge" id="drawerBadge">Trek</span>
+        <h2 class="drawer-img-title" id="drawerTitle"></h2>
+        <div class="drawer-img-loc"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span id="drawerLoc"></span></div>
+      </div>
+    </div>
+    <div class="drawer-scroll">
+      <div class="drawer-body">
+        <div class="drawer-chips" id="drawerChips"></div>
+        <div>
+          <div class="drawer-block-title">About This</div>
+          <p class="drawer-desc" id="drawerDesc"></p>
+        </div>
+        <div>
+          <div class="drawer-block-title">Highlights</div>
+          <div class="drawer-highlights" id="drawerHighlights"></div>
+        </div>
+      </div>
+    </div>
+    <div class="drawer-footer">
+      <div class="drawer-footer-price">
+        <div class="drawer-footer-from">Starting from</div>
+        <div class="drawer-footer-amount" id="drawerPrice"></div>
+        <div class="drawer-footer-per">per person</div>
+      </div>
+      <a href="contact.html" class="btn btn-amber">Book Now &#x2192;</a>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

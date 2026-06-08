@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Categories — OneSanchara</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23156843'/><path d='M16 6 L26 22 H6 Z' fill='white'/></svg>">
+  <style>
+    .cat-big-card {
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      position: relative;
+      cursor: pointer;
+      transition: transform .35s var(--ease-spring), box-shadow .35s;
+    }
+    .cat-big-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-xl); }
+    .cat-big-card img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s; }
+    .cat-big-card:hover img { transform: scale(1.06); }
+    .cat-big-overlay { position: absolute; inset: 0; background: linear-gradient(180deg, transparent 30%, rgba(6,33,22,.82) 100%); }
+    .cat-big-content { position: absolute; bottom: 0; left: 0; right: 0; padding: 28px; }
+    .cat-big-icon { width: 48px; height: 48px; background: rgba(255,255,255,.15); backdrop-filter: blur(8px); border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; margin-bottom: 12px; transition: background .25s; }
+    .cat-big-card:hover .cat-big-icon { background: var(--amber-500); }
+    .cat-big-icon svg { width: 24px; height: 24px; color: #fff; }
+    .cat-big-name { font-family: var(--font-display); font-size: 1.2rem; font-weight: 700; color: #fff; margin-bottom: 4px; }
+    .cat-big-meta { font-size: 0.8rem; color: rgba(255,255,255,.65); }
+    .cat-big-link { display: inline-flex; align-items: center; gap: 6px; margin-top: 12px; font-size: 0.82rem; font-weight: 600; color: rgba(255,255,255,.8); background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.2); border-radius: var(--radius-full); padding: 6px 14px; transition: all .2s; }
+    .cat-big-card:hover .cat-big-link { background: var(--amber-500); color: var(--neutral-900); border-color: var(--amber-500); }
+  </style>
+</head>
+<body>
+
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<nav class="navbar scrolled" id="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="nav-logo">
+      <div class="nav-logo-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l4-8 4 4 3-6 4 10"/><path d="M3 21h18"/></svg></div>
+      <span class="nav-logo-text">One<span>Sanchara</span></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="destinations.html" class="nav-link">Destinations</a></li>
+      <li><a href="categories.html" class="nav-link active">Categories</a></li>
+      <li><a href="find-packages.html" class="nav-link">Find Trips</a></li>
+      <li><a href="about.html" class="nav-link">About</a></li>
+      <li><a href="blogs.html" class="nav-link">Blogs</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="nav-hamburger" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+<nav class="mobile-nav" id="mobileNav">
+  <a href="index.html">Home</a><a href="destinations.html">Destinations</a><a href="categories.html">Categories</a>
+  <a href="find-packages.html">Find Trips</a><a href="about.html">About Us</a><a href="blogs.html">Blogs</a><a href="contact.html">Contact</a>
+  <div class="mobile-nav-footer"><a href="find-packages.html" class="btn btn-amber btn-lg">Explore All Trips →</a></div>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="container page-hero-content">
+    <div class="breadcrumb"><a href="index.html">Home</a><span class="breadcrumb-sep">›</span><span>Categories</span></div>
+    <h1 class="reveal">Trip Categories</h1>
+    <p class="reveal delay-1">Browse 77+ events across all trip types — from ₹165 sunrise treks to ₹57,000 international adventures.</p>
+  </div>
+</section>
+
+<!-- CATEGORIES GRID -->
+<section style="padding:var(--section-py) 0;background:var(--bg);">
+  <div class="container">
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:24px;">
+
+      <div class="cat-big-card reveal" style="aspect-ratio:3/4;" data-drawer="true" data-title="Sunrise Treks" data-img="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80&auto=format&fit=crop" data-badge="30 Events" data-price="₹165" data-duration="1 Day" data-difficulty="Easy to Moderate" data-location="Bengaluru Region, KA" data-desc="Wake up before dawn, trek through misty forests, and watch the sunrise paint the sky from a mountain summit. OneSanchara runs 30+ sunrise treks — Skandagiri, Nandi Hills, Makalidurga, and more." data-highlights="Night departure from Bengaluru|30+ sunrise trek options|Expert certified guides|From ₹165 per person|Solo travellers always welcome">
+        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80&auto=format&fit=crop" alt="Sunrise Treks" loading="lazy">
+        <div class="cat-big-overlay"></div>
+        <div class="cat-big-content">
+          <div class="cat-big-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg></div>
+          <div class="cat-big-name">Sunrise Treks</div>
+          <div class="cat-big-meta">30 events · from ₹165 / person</div>
+          <div class="cat-big-meta" style="margin-top:4px;">Skandagiri · Nandi Hills · Makalidurga</div>
+          <a href="find-packages.html" class="cat-big-link">Explore →</a>
+        </div>
+      </div>
+
+      <div class="cat-big-card reveal delay-1" style="aspect-ratio:3/4;" data-drawer="true" data-title="Backpacking Trips" data-img="https://images.unsplash.com/photo-1527856263669-12c3a0af2aa6?w=600&q=80&auto=format&fit=crop" data-badge="43 Events" data-price="₹629" data-duration="2–4 Days" data-difficulty="Easy to Moderate" data-location="South India" data-desc="Pack light and go far. Our backpacking trips take you to iconic South Indian destinations — Goa beaches, Pondicherry French quarters, Hampi ruins, and more. All logistics handled." data-highlights="43 backpacking destinations|Hostel and homestay stays|Transport from Bengaluru included|Guided local experiences|Budget-friendly from ₹629">
+        <img src="https://images.unsplash.com/photo-1527856263669-12c3a0af2aa6?w=600&q=80&auto=format&fit=crop" alt="Backpacking" loading="lazy">
+        <div class="cat-big-overlay"></div>
+        <div class="cat-big-content">
+          <div class="cat-big-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><rect x="9" y="2" width="6" height="10" rx="1"/><path d="M12 12v6"/></svg></div>
+          <div class="cat-big-name">Backpacking Trips</div>
+          <div class="cat-big-meta">43 events · from ₹629 / person</div>
+          <div class="cat-big-meta" style="margin-top:4px;">Goa · Pondicherry · Hampi</div>
+          <a href="find-packages.html" class="cat-big-link">Explore →</a>
+        </div>
+      </div>
+
+      <div class="cat-big-card reveal delay-2" style="aspect-ratio:3/4;" data-drawer="true" data-title="Two-Day Treks" data-img="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=600&q=80&auto=format&fit=crop" data-badge="30 Events" data-price="₹1,999" data-duration="2 Days / 1 Night" data-difficulty="Moderate" data-location="Western Ghats" data-desc="Go deeper into the wilderness with our weekend treks. Stay overnight in tents or forest homestays, wake up to mountain views, and trek through the Western Ghats at your own pace." data-highlights="Overnight camping or homestay|30 weekend trek options|Summit views and forest trails|All meals included|From ₹1,999 per person">
+        <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=600&q=80&auto=format&fit=crop" alt="Two Day Treks" loading="lazy">
+        <div class="cat-big-overlay"></div>
+        <div class="cat-big-content">
+          <div class="cat-big-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></div>
+          <div class="cat-big-name">Two-Day Treks</div>
+          <div class="cat-big-meta">30 events · from ₹1,999 / person</div>
+          <div class="cat-big-meta" style="margin-top:4px;">Coorg · Chikmagalur · Wayanad</div>
+          <a href="find-packages.html" class="cat-big-link">Explore →</a>
+        </div>
+      </div>
+
+      <div class="cat-big-card reveal delay-3" style="aspect-ratio:3/4;" data-drawer="true" data-title="Women-Only Trips" data-img="https://images.unsplash.com/photo-1535498730771-e735b998cd64?w=600&q=80&auto=format&fit=crop" data-badge="Safe & Curated" data-price="₹1,999" data-duration="1–2 Days" data-difficulty="Easy" data-location="All Destinations" data-desc="Safe, curated, and empowering adventures designed exclusively for women. Led by female trip leaders, these carefully planned trips let women explore freely and confidently." data-highlights="Female trip leaders|Safe verified accommodations|All destinations available|Community of like-minded women|Customizable for groups">
+        <img src="https://images.unsplash.com/photo-1535498730771-e735b998cd64?w=600&q=80&auto=format&fit=crop" alt="Women Trips" loading="lazy">
+        <div class="cat-big-overlay"></div>
+        <div class="cat-big-content">
+          <div class="cat-big-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <div class="cat-big-name">Women Trips</div>
+          <div class="cat-big-meta">Safe · Curated · Empowering</div>
+          <div class="cat-big-meta" style="margin-top:4px;">All destinations available</div>
+          <a href="find-packages.html" class="cat-big-link">Explore →</a>
+        </div>
+      </div>
+
+      <div class="cat-big-card reveal delay-1" style="aspect-ratio:3/4;" data-drawer="true" data-title="One Day Trips" data-img="https://images.unsplash.com/photo-1505118380757-91f5f5632de0?w=600&q=80&auto=format&fit=crop" data-badge="17 Events" data-price="₹629" data-duration="1 Day" data-difficulty="Moderate" data-location="South India" data-desc="No need for a long vacation — one-day trips are packed with adventure and back by evening. Kudremukh, Kumara Parvatha, Mullayanagiri, and 14 more day-trek options every weekend." data-highlights="17 one-day trek options|Back home same evening|Certified local guides|Lunch and snacks included|From ₹629 per person">
+        <img src="https://images.unsplash.com/photo-1505118380757-91f5f5632de0?w=600&q=80&auto=format&fit=crop" alt="One Day Trips" loading="lazy">
+        <div class="cat-big-overlay"></div>
+        <div class="cat-big-content">
+          <div class="cat-big-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+          <div class="cat-big-name">One Day Trips</div>
+          <div class="cat-big-meta">17 events · from ₹629 / person</div>
+          <div class="cat-big-meta" style="margin-top:4px;">Kudremukh · Kumara Parvatha</div>
+          <a href="find-packages.html" class="cat-big-link">Explore →</a>
+        </div>
+      </div>
+
+      <div class="cat-big-card reveal delay-2" style="aspect-ratio:3/4;" data-drawer="true" data-title="Water Sports & Adventure" data-img="https://images.unsplash.com/photo-1451772741724-d20990422508?w=600&q=80&auto=format&fit=crop" data-badge="Thrilling" data-price="₹3,500" data-duration="1–2 Days" data-difficulty="Easy to Challenging" data-location="Dandeli & Gokarna, KA" data-desc="Dive into adrenaline-pumping water adventures at Dandeli and Gokarna. White-water rafting, kayaking, scuba diving, and cliff rappelling with certified instructors." data-highlights="White-water rafting at Dandeli|Scuba diving at Gokarna|Kayaking and cliff jumping|Certified instructors|All safety gear included">
+        <img src="https://images.unsplash.com/photo-1451772741724-d20990422508?w=600&q=80&auto=format&fit=crop" alt="Water Sports" loading="lazy">
+        <div class="cat-big-overlay"></div>
+        <div class="cat-big-content">
+          <div class="cat-big-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h20M2 12c3-4 5-4 8 0s5 4 8 0M2 18c3-4 5-4 8 0s5 4 8 0M2 6c3-4 5-4 8 0s5 4 8 0"/></svg></div>
+          <div class="cat-big-name">Water Sports</div>
+          <div class="cat-big-meta">Kayaking · Scuba · Rappelling</div>
+          <div class="cat-big-meta" style="margin-top:4px;">Dandeli · Gokarna</div>
+          <a href="find-packages.html" class="cat-big-link">Explore →</a>
+        </div>
+      </div>
+
+      <div class="cat-big-card reveal delay-3" style="aspect-ratio:3/4;" data-drawer="true" data-title="International Trips" data-img="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=600&q=80&auto=format&fit=crop" data-badge="Go Global" data-price="₹45,000" data-duration="6–8 Days" data-difficulty="Easy" data-location="Dubai · Bhutan & More" data-desc="Cross borders and discover new worlds. OneSanchara organises international trips to Dubai, Bhutan, and more. Comprehensive packages include flights, visa, accommodation, and guided tours." data-highlights="Currently: Dubai & Bhutan packages|Flights from Bengaluru included|Visa assistance provided|Premium accommodations|New destinations being added">
+        <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=600&q=80&auto=format&fit=crop" alt="International" loading="lazy">
+        <div class="cat-big-overlay"></div>
+        <div class="cat-big-content">
+          <div class="cat-big-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg></div>
+          <div class="cat-big-name">International Trips</div>
+          <div class="cat-big-meta">Dubai · Bhutan · &amp; More</div>
+          <div class="cat-big-meta" style="margin-top:4px;">from ₹45,000 / person</div>
+          <a href="find-packages.html" class="cat-big-link">Explore →</a>
+        </div>
+      </div>
+
+      <div class="cat-big-card reveal delay-4" style="aspect-ratio:3/4;" data-drawer="true" data-title="Corporate Outings" data-img="https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?w=600&q=80&auto=format&fit=crop" data-badge="Custom" data-price="Custom" data-duration="1–3 Days" data-difficulty="Easy" data-location="All Destinations" data-desc="Strengthen team bonds through shared adventure. We design custom corporate outings for 10 to 200+ employees — team-building activities, offsite retreats, and adventure challenges." data-highlights="Customised itineraries|10 to 200+ participants|Team-building activities|Corporate pricing available|Contact us to plan">
+        <img src="https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?w=600&q=80&auto=format&fit=crop" alt="Corporate" loading="lazy">
+        <div class="cat-big-overlay"></div>
+        <div class="cat-big-content">
+          <div class="cat-big-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="15" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg></div>
+          <div class="cat-big-name">Corporate Outings</div>
+          <div class="cat-big-meta">Custom packages · 10+ people</div>
+          <div class="cat-big-meta" style="margin-top:4px;">Team-building · Off-sites</div>
+          <a href="contact.html" class="cat-big-link">Enquire →</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section style="padding:var(--section-py) 0;background:var(--bg-alt);">
+  <div class="container" style="text-align:center;">
+    <div class="eyebrow reveal" style="justify-content:center;margin-bottom:14px;"><span style="background:var(--primary-500);"></span>Not sure where to start?</div>
+    <h2 class="reveal delay-1" style="margin-bottom:14px;">Let Us Help You Plan</h2>
+    <p class="reveal delay-2" style="max-width:480px;margin:0 auto 28px;">Tell us your dates, budget, and group size — we'll curate the perfect adventure just for you.</p>
+    <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;" class="reveal delay-3">
+      <a href="contact.html" class="btn btn-primary btn-lg">Plan My Trip</a>
+      <a href="find-packages.html" class="btn btn-outline btn-lg">Browse All Trips</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo"><div class="footer-logo-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l4-8 4 4 3-6 4 10"/><path d="M3 21h18"/></svg></div><span class="footer-logo-text">One<span>Sanchara</span></span></div>
+        <p class="footer-desc">Bengaluru's most trusted trek &amp; travel organiser since 2014.</p>
+        <div class="footer-socials"><a href="#" class="social-btn"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a></div>
+      </div>
+      <div class="footer-col"><h4>Quick Links</h4><ul class="footer-links"><li><a href="index.html" class="footer-link">Home</a></li><li><a href="find-packages.html" class="footer-link">Find Packages</a></li><li><a href="about.html" class="footer-link">About</a></li><li><a href="contact.html" class="footer-link">Contact</a></li></ul></div>
+      <div class="footer-col"><h4>Categories</h4><ul class="footer-links"><li><a href="#" class="footer-link">Sunrise Treks</a></li><li><a href="#" class="footer-link">Backpacking</a></li><li><a href="#" class="footer-link">Women Trips</a></li><li><a href="#" class="footer-link">International</a></li></ul></div>
+      <div class="footer-col"><h4>Contact</h4><div class="footer-contact-items"><div class="footer-contact-item"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><div class="footer-contact-text"><strong>Base City</strong>Bengaluru, Karnataka</div></div></div></div>
+    </div>
+    <div class="footer-bottom"><p class="footer-copy">© 2025 OneSanchara. All rights reserved.</p></div>
+  </div>
+</footer>
+
+<div class="wa-float">
+  <span class="wa-tooltip">Chat on WhatsApp</span>
+  <a href="contact.html" target="_blank" rel="noopener" class="wa-btn">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+</div>
+
+<script src="js/main.js"></script>
+
+<!-- Detail Drawer -->
+<div class="detail-drawer" id="detailDrawer">
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <div class="drawer-panel">
+    <div class="drawer-header-img">
+      <img id="drawerImg" src="" alt="">
+      <div class="drawer-img-overlay"></div>
+      <button class="drawer-close" id="drawerClose">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div class="drawer-img-bottom">
+        <span class="drawer-img-badge" id="drawerBadge">Trek</span>
+        <h2 class="drawer-img-title" id="drawerTitle"></h2>
+        <div class="drawer-img-loc"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span id="drawerLoc"></span></div>
+      </div>
+    </div>
+    <div class="drawer-scroll">
+      <div class="drawer-body">
+        <div class="drawer-chips" id="drawerChips"></div>
+        <div>
+          <div class="drawer-block-title">About This</div>
+          <p class="drawer-desc" id="drawerDesc"></p>
+        </div>
+        <div>
+          <div class="drawer-block-title">Highlights</div>
+          <div class="drawer-highlights" id="drawerHighlights"></div>
+        </div>
+      </div>
+    </div>
+    <div class="drawer-footer">
+      <div class="drawer-footer-price">
+        <div class="drawer-footer-from">Starting from</div>
+        <div class="drawer-footer-amount" id="drawerPrice"></div>
+        <div class="drawer-footer-per">per person</div>
+      </div>
+      <a href="contact.html" class="btn btn-amber">Book Now &#x2192;</a>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
