@@ -1994,3 +1994,33 @@ input[type="range"].filter-range::-webkit-slider-thumb:hover { transform: scale(
 [data-drawer] * { pointer-events: none; }
 [data-drawer] a,
 [data-drawer] button { pointer-events: all; }
+
+/* ============================================================
+   24. NAVBAR TOP-GRADIENT FIX + HERO OVERLAY TOP BOOST
+   ============================================================ */
+/* Dark gradient at the very top of hero so transparent navbar stays readable */
+.hero::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 160px;
+  background: linear-gradient(180deg, rgba(6,33,22,.75) 0%, transparent 100%);
+  z-index: 1;
+  pointer-events: none;
+}
+/* Navbar: subtle always-visible background even when not scrolled */
+.navbar:not(.scrolled) {
+  background: linear-gradient(180deg, rgba(6,33,22,.45) 0%, transparent 100%);
+}
+/* Nav logo text: always legible with a subtle shadow */
+.nav-logo-text {
+  text-shadow: 0 1px 8px rgba(0,0,0,.35);
+}
+/* Nav links on transparent navbar */
+.navbar:not(.scrolled) .nav-link {
+  color: rgba(255,255,255,.88);
+  text-shadow: 0 1px 4px rgba(0,0,0,.4);
+}
+.navbar:not(.scrolled) .nav-link:hover {
+  color: #fff;
+}

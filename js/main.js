@@ -221,11 +221,13 @@ document.addEventListener('DOMContentLoaded', () => {
   /* ── Hero search form ────────────────────────────────── */
   document.getElementById('heroSearchForm')?.addEventListener('submit', e => {
     e.preventDefault();
-    const dest = document.getElementById('searchDest')?.value;
-    const cat  = document.getElementById('searchCat')?.value;
+    const dest   = document.getElementById('searchDest')?.value   || '';
+    const cat    = document.getElementById('searchCat')?.value    || '';
+    const budget = document.getElementById('searchBudget')?.value || '';
     const params = new URLSearchParams();
-    if (dest) params.set('destination', dest);
-    if (cat)  params.set('category', cat);
+    if (dest)   params.set('destination', dest);
+    if (cat)    params.set('category', cat);
+    if (budget) params.set('budget', budget);
     window.location.href = `find-packages.html?${params.toString()}`;
   });
 
@@ -392,4 +394,77 @@ document.head.appendChild(style);
     }
     applyFilters();
   });
+})();
+
+/* ════════════════════════════════════════════════
+   URL PARAMS → FILTER (find-packages.html)
+   Reads ?destination=Gokarna&category=Sunrise+Treks&budget=Under+₹500
+   and pre-ticks the matching filter checkboxes, then applies.
+════════════════════════════════════════════════ */
+(function applyUrlFilters() {
+  const params = new URLSearchParams(window.location.search);
+  if (!params.toString()) return;
+
+  const dest   = params.get('destination') || '';
+  const cat    = params.get('category')    || '';
+  const budget = params.get('budget')      || '';
+
+  // Destination → state filter value
+  const stateMap = {
+    coorg:'karnataka', chikmagalur:'karnataka', dandeli:'karnataka',
+    gokarna:'karnataka', kodachadri:'karnataka', hampi:'karnataka', sakleshpur:'karnataka',
+    wayanad:'kerala', munnar:'kerala', alleppey:'kerala', varkala:'kerala',
+    ooty:'tamilnadu', kodaikanal:'tamilnadu', kanyakumari:'tamilnadu', yercaud:'tamilnadu',
+    dubai:'international', bhutan:'international'
+  };
+
+  // Category label → cat filter value
+  const catMap = {
+    'sunrise treks':'sunrise', 'backpacking trips':'backpacking',
+    'two day treks':'twoday',  'one day trips':'oneday',
+    'weekend getaways':'twoday','women trips':'women',
+    'international':'international','water sports':'watersports'
+  };
+
+  // Budget label → max price number
+  const budgetMap = {
+    'under ₹500': 500,
+    '₹500 – ₹2,000': 2000,
+    '₹2,000 – ₹6,000': 6000,
+    'above ₹6,000': 57000
+  };
+
+  const stateVal  = stateMap[dest.toLowerCase().trim()]   || '';
+  const catVal    = catMap[cat.toLowerCase().trim()]      || '';
+  const budgetMax = budgetMap[budget.toLowerCase().trim()] || 0;
+
+  // Tick the right checkboxes
+  document.querySelectorAll('.filter-check input[data-filter]').forEach(cb => {
+    if (stateVal && cb.dataset.filter === 'state' && cb.dataset.value === stateVal) cb.checked = true;
+    if (catVal   && cb.dataset.filter === 'cat'   && cb.dataset.value === catVal)   cb.checked = true;
+  });
+
+  // Set budget slider
+  if (budgetMax) {
+    const range = document.getElementById('budgetRange');
+    if (range) {
+      range.value = budgetMax;
+      const bv = document.getElementById('budgetVal');
+      if (bv) bv.textContent = '₹' + Number(budgetMax).toLocaleString('en-IN');
+    }
+  }
+
+  // Trigger filter — wait for DOM to be fully settled
+  if (stateVal || catVal || budgetMax) {
+    setTimeout(() => {
+      document.querySelector('.filter-check input[data-filter]')?.dispatchEvent(new Event('change'));
+    }, 80);
+  }
+
+  // Update results heading to show what was searched
+  const countEl = document.querySelector('.results-count');
+  if (countEl && (dest || cat)) {
+    const label = [dest, cat].filter(Boolean).join(' · ');
+    countEl.innerHTML = `Showing results for <strong>${label}</strong>`;
+  }
 })();
